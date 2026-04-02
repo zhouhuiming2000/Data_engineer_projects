@@ -1,0 +1,12 @@
+# macOS system files
+.DS_Store
+
+# dbt generated files
+target/
+dbt_modules/
+logs/
+
+# Docker temporary files
+*.log
+*.env
+docker_tutorial/getting-started-app/.git
